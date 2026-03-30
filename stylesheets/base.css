@@ -1,0 +1,45 @@
+* {
+    box-sizing: border-box;
+}
+
+body {
+    background-color: #154287;
+}
+
+button {
+    background: none;
+    border: none;
+    padding: 0;
+    cursor: pointer;
+    font-family: 'TT Fors Edu Cond';
+    font-weight: normal;
+}
+
+.px70 {
+    font-size: 70px;
+}
+
+.px48 {
+    font-size: 48px;
+}
+
+.px40 {
+    font-size: 40px;
+}
+
+.px36 {
+    font-size: 36px;
+}
+
+.px32 {
+    font-size: 32px;
+}
+
+.font-fors {
+    font-family: 'TT Fors Edu Cond';
+    font-weight: normal;
+}
+
+.white {
+    color: #fff;
+}

@@ -1,0 +1,540 @@
+@media (max-width: 768px) {
+    .container {
+        max-width: 768px;
+        padding: 0 40px;
+    }
+
+    .px70 {
+        font-size: 40px;
+    }
+
+    .px40 {
+        font-size: 32px;
+    }
+
+    .px36 {
+        font-size: 24px;
+    }
+
+    /* 1 блок */
+    .enter {
+        height: auto;
+        background-size: cover;
+    }
+
+    .enter .container {
+        height: auto;
+        padding-top: 30px;
+        padding-bottom: 30px;
+    }
+
+    .lights {
+        width: 100%;
+        justify-content: space-between;
+        margin-top: -20px;
+    }
+
+    .light-left,
+    .light-right {
+        width: 360px;
+    }
+
+    .flex-up {
+        margin-top: 20px;
+    }
+
+    .btn-question svg {
+        display: block;
+        width: 95px;
+        height: auto;
+    }
+
+    .flex-down {
+        display: flex;
+        flex-direction: column;
+        gap: 30px;
+    }
+
+    .flex-down-btn {
+        margin-bottom: 0;
+        align-self: flex-start;
+        width: 260px;
+        position: relative;
+    }
+
+    .btn-enter {
+        width: 260px;
+        display: block;
+        position: relative;
+        z-index: 1;
+    }
+
+    .btn-enter svg {
+        display: block;
+        width: 100%;
+        height: auto;
+    }
+
+    .btn-data {
+        position: absolute;
+        top: 10px;
+        left: 10px;
+        padding: 28px 24px;
+        gap: 20px;
+        width: 100%;
+        box-sizing: border-box;
+        z-index: 2;
+    }
+
+    .btn-arrow img {
+        width: 20px;
+        height: auto;
+    }
+
+    .btn-arrow {
+        margin-top: 12px;
+    }
+
+    .flex-down-logo {
+        margin-top: 0;
+    }
+
+    
+
+    /* 2 блок */
+    .access {
+        min-height: auto;
+    }
+
+    #p5-bg {
+        min-height: 880px;
+    }
+
+    .access .container {
+        height: auto;
+        min-height: auto;
+        padding-top: 70px;
+        padding-bottom: 60px;
+        display: flex;
+        flex-direction: column;
+        align-items: stretch;
+        justify-content: flex-start;
+        gap: 0;
+    }
+
+    .access-left {
+        width: 100%;
+        display: flex;
+        flex-direction: column;
+        align-items: center;
+        position: relative;
+        margin-bottom: 0;
+    }
+
+    #bubble-text {
+        position: static;
+        left: 138px;
+        width: 320px;
+        max-width: 100%;
+    }
+
+    #bubble-text img {
+        width: 100%;
+        height: auto;
+        display: block;
+    }
+
+    #security {
+        width: 100%;
+        display: flex;
+        justify-content: center;
+        margin-bottom: 0;
+    }
+
+    #security img {
+        max-width: 300px;
+        width: auto;
+        height: auto;
+    }
+
+    .access-right {
+        width: 100%;
+        display: flex;
+        justify-content: center;
+    }
+
+    .form {
+        width: 100%;
+        max-width: 688px;
+        height: auto;
+        margin-bottom: 20px;
+        padding: 34px;
+        display: flex;
+        gap: 24px;
+    }
+
+    .form-left {
+        width: 220px;
+        flex-shrink: 0;
+    }
+
+    .form-left-avatar img {
+        width: 100%;
+        height: auto;
+        display: block;
+    }
+
+    .form-left-arrows {
+        gap: 12px;
+    }
+
+    .form-left-arrows-left svg,
+    .form-left-arrows-right svg {
+        width: 90px;
+        height: auto;
+    }
+
+    .form-right {
+        flex: 1;
+        min-width: 0;
+    }
+
+    .form-right-list {
+        gap: 16px;
+    }
+
+    .input-field {
+        width: 100%;
+        font-size: 28px;
+    }
+
+    .line {
+        width: 100%;
+    }
+
+    .warning-img {
+        top: 60px;
+        left: 82%;
+        width: 160px;
+    }
+
+    .access-btn {
+        margin-top: 18px;
+        padding: 12px 0;
+        font-size: 28px;
+    }
+
+    .entrance {
+        bottom: 20px;
+    }
+
+    .lock {
+        left: 46%;
+    }
+
+    /* баблы между блоками */
+    .talk {
+        margin-top: 30px;
+        margin-left: 0;
+        padding: 0 10px;
+        gap: 10px;
+    }
+
+    .talk img {
+        width: 40%;
+        max-width: 270px;
+        height: auto;
+    }
+
+    /* 3 блок */
+    .menu-wrapper {
+        overflow: hidden;
+    }
+
+    .bubble-menu {
+        top: 7%;
+        left: 55%;
+        width: 270px;
+        height: auto;
+    }
+
+    .menu {
+        padding: 0 40px;
+        gap: 20px;
+    }
+
+    .menu-card {
+        width: 300px;
+        height: 330px;
+        border-width: 7px;
+    }
+
+    .menu-img {
+        width: 60%;
+        height: auto;
+    }
+
+    .menu-img.small-img {
+        width: 50%;
+        height: auto;
+    }
+
+    .menu-card.show-content {
+        padding: 30px;
+    }
+
+    .menu-card-content {
+        gap: 16px;
+    }
+
+    .menu-card-content-list {
+        gap: 10px;
+    }
+
+
+    /* 4 блок */
+    .bar {
+        height: 760px;
+        background-size: cover;
+    }
+
+    .bar .container {
+        height: 760px;
+        padding-bottom: 40px;
+        justify-content: space-between;
+    }
+
+    .bar-question {
+        top: 120px;
+        left: 60%;
+        right: 40px;
+    }
+
+    .bar-question svg {
+        width: 120px;
+        height: auto;
+    }
+
+    #cup-1 img,
+    #cup-2 img,
+    #cup-3 img {
+        width: 170px;
+        height: auto;
+    }
+
+    /* 5 блок */
+    .concert {
+        height: 650px;
+    }
+
+    .lets-play {
+        height: 200px;
+        background-size: contain;
+    }
+
+    .lets-play .px70 {
+        padding: 30px 0 0 40px;
+        font-size: 38px;
+    }
+
+    .instruments {
+        position: relative;
+        top: 100px;
+        left: 0;
+        display: flex;
+        justify-content: space-around;
+        max-width: 100%;
+        overflow: hidden;
+    }
+
+    .instrument {
+        flex: 0 0 auto;
+        transform: none;
+        margin: 0;
+    }
+
+    .instrument img {
+        max-height: 320px;
+        height: auto;
+        width: auto;
+        display: block;
+    }
+
+    #trumpet img {
+        max-height: 290px;
+    }
+
+    .scene {
+        width: 100%;
+        height: auto;
+        margin-bottom: -100px;
+    }
+
+
+    /* 6 блок */
+    .back-home {
+        height: auto;
+        min-height: 0;
+    }
+
+    .game-wrapper {
+        padding-top: 180px;
+        padding-bottom: 60px;
+        flex-direction: column;
+        gap: 24px;
+    }
+
+    .game-info {
+        border-width: 7px;
+        width: 100%;
+        height: auto;
+        padding: 36px;
+        display: flex;
+        flex-direction: row;
+        align-items: flex-start;
+        gap: 20px;
+    }
+
+    .instructions {
+        margin-top: 0;
+    }
+
+    .game-info .px70 {
+        font-size: 64px;
+    }
+
+    .bottles {
+        display: none;
+    }
+
+    .game-field-container {
+        width: 100%;
+        display: flex;
+        flex-direction: column;
+        align-items: center;
+    }
+
+    #maze {
+        transform: scale(0.97);
+        transform-origin: top center;
+        border-width: 7px;
+    }
+
+    .mobile-controls {
+        margin-top: -5px;
+        gap: 10px;
+    }
+
+    .control-btn {
+        width: 165px;
+        height: 60px;
+        font-size: 48px;
+    }
+
+    .popup-content {
+        max-width: 520px;
+        padding: 40px 28px;
+        border-width: 7px;
+    }
+
+    #popup-text {
+        font-size: 34px;
+    }
+
+    #popup-btn {
+        padding: 14px 44px;
+        font-size: 26px;
+    }
+
+    /* футер */
+
+    .footer-logo {
+        width: auto;
+        height: 77px;
+    }
+
+    .footer .px70 {
+        font-size: 40px;
+    }
+
+    .footer .px48 {
+        font-size: 30px;
+    }
+
+    .footer .px40 {
+    font-size: 26px;
+    }
+
+    .footer .px32 {
+    font-size: 20px;
+    }
+}
+
+@media (max-width: 640px) {
+
+    .talk {
+        margin-left: -30px;
+        padding: 0;
+        gap: 0;
+    }
+
+    #maze {
+        transform: scale(0.79);
+    }
+
+    .mobile-controls {
+        flex-wrap: wrap;
+        margin-top: 0;
+        gap: 10px;
+    }
+
+    #btn-down {
+        order: 4;
+    }
+
+    #btn-right {
+        order: 3;
+    }
+
+    .control-btn {
+        width: 135px;
+        height: 60px;
+        font-size: 48px;
+    }
+}
+
+
+/* переверни телефон  */
+
+.rotate-warning {
+    position: fixed;
+    inset: 0;
+    background: #154287;
+    z-index: 9999;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+}
+
+.rotate-warning.hidden {
+    display: none;
+}
+
+.rotate-title {
+    margin-top: 20px;
+    margin-bottom: 20px;
+}
+
+.rotate-arrow {
+    margin: 40px 0 20px 0;
+}
+
+.rotate-text {
+    font-size: 60px;
+    padding: 20px 0;
+}
+
+.security-rotate {
+    bottom: 0;
+}

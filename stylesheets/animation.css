@@ -1,0 +1,67 @@
+.light-left {
+  transform-origin: top center; 
+  animation: light-left 2s ease-in-out infinite;
+}
+
+@keyframes light-left {
+  0% {
+    transform: rotate(0deg);
+  }
+  25% {
+    transform: rotate(15deg);
+  }
+  75% {
+    transform: rotate(-15deg);
+  }
+  100% {
+    transform: rotate(0deg);
+  }
+}
+
+.light-right {
+  transform-origin: top center; 
+  animation: light-right 2s ease-in-out infinite;
+}
+
+@keyframes light-right {
+  0% {
+    transform: rotate(0deg);
+  }
+  25% {
+    transform: rotate(-15deg);
+  }
+  75% {
+    transform: rotate(15deg);
+  }
+  100% {
+    transform: rotate(0deg);
+  }
+}
+
+/* ноты */
+
+@keyframes note {
+    0% {
+        opacity: 0;
+        transform: translateY(0) scale(0.6);
+    }
+    20% {
+        opacity: 1;
+    }
+    100% {
+        opacity: 0;
+        transform: translateY(-160px) scale(1.1);
+    }
+}
+
+/* бабл */
+
+#bubble-text {
+    animation: moveBubble 2s cubic-bezier(0,1.51,1,.99) infinite;
+}
+
+@keyframes moveBubble {
+    0%, 100% { transform: translateY(0); }
+    
+    50% { transform: translateY(10px); }
+}

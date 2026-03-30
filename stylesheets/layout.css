@@ -1,0 +1,710 @@
+body {
+    font-family: 'TT Bluescreens Edu';
+    font-weight: 500;
+    color: #fff;
+}
+
+.container {
+    max-width: 1440px;
+    margin: 0 auto;
+    padding: 0 90px;
+}
+
+/* 1 блок "вход" */
+
+.enter {
+    height: 800px;
+    background-image: url("../images/1-enter/bg.svg");
+    background-size: cover;
+    background-position: center;
+    background-repeat: repeat-x;
+}
+
+.gradient {
+    position: relative;
+    overflow: hidden;
+}
+
+.gradient::after {
+    content: "";
+    position: absolute;
+    bottom: 0;
+    left: 0;
+    right: 0;
+    height: 80%;
+    background: linear-gradient(to bottom, transparent, #154287);
+    pointer-events: none;
+    z-index: 1;
+}
+
+.lights {
+    display: flex;
+    grid-area: 500px;
+    position: absolute;
+    margin-top: -50px;
+}
+
+.enter .container {
+    height: 750px;
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+    position: relative;
+    z-index: 10;
+}
+
+.flex-up {
+    display: flex;
+    justify-content: flex-end;
+    margin-top: 50px;
+}
+
+.btn-question path:first-child {
+    fill: white;
+    transition: fill 0.3s ease;
+}
+
+.btn-question:hover path:first-child {
+    fill: #DFEBFF;
+}
+
+.flex-down-btn {
+    margin-bottom: -180px;
+    position: relative;
+}
+
+.btn-enter path {
+    fill: white;
+    transition: fill 0.3s ease;
+}
+
+.btn-enter:hover path {
+    fill: #DFEBFF;
+}
+
+.btn-data {
+    color: #154287;
+    display: flex;
+    gap: 25px;
+    position: absolute;
+    padding: 60px 50px;
+    pointer-events: none;
+}
+
+.btn-arrow {
+    margin-top: 26px;
+}
+
+/* логотип */
+
+.flex-down-logo {
+    display: flex;
+    justify-content: space-between;
+    width: 100%;
+    font-size: clamp(60px, 18vw, 340px);
+    margin-top: 180px;
+    padding: 0 3vw;
+}
+
+.logo > div {
+  min-width: 0;
+  flex-shrink: 1;
+}
+
+.letters-left {
+    transform: rotate(7deg);
+}
+
+.letters-right {
+    transform: rotate(-7deg);
+}
+
+.letter-Y {
+    display: flex;
+    flex-direction: column;
+    position: relative;
+    font-size: 1em;
+}
+
+.move-Y {
+    position: relative;
+    top: -0.2em;
+}
+
+.green-circle-top {
+    position: absolute;
+    position: absolute;
+    top: -0.6em;
+    left: 0.15em;
+    width: 0.15em;
+    height: 0.15em;
+    border-radius: 50px;
+    background-color: #CFFF04;
+}
+
+.green-circle-bottom {
+    position: absolute;
+    top: -0.35em;
+    left: 0.05em;
+    width: 0.15em;
+    height: 0.15em;
+    border-radius: 50px;
+    background-color: #CFFF04;
+}
+
+.dash {
+    display: flex;
+    align-items: center;
+    font-family:'TT Bluescreens Edu';
+    font-weight: 600;
+    letter-spacing: 0.14em;
+    font-size: 0.18em;
+}
+
+/* 2 блок "доступ" */
+
+.access {
+    position: relative;
+    overflow: hidden;
+}
+
+#p5-bg {
+    position: absolute;
+    inset: 0;
+    z-index: 0;
+}
+
+.entrance {
+    position: absolute;
+    bottom: 40px;
+    width: 100%;
+}
+
+.lock {
+    position: absolute;
+    top: -35px;
+    left: 48%;
+}
+
+.entrance-line {
+    height: 8px;
+    width: 100%;
+    background-color: #fff;
+}
+
+.access .container {
+    height: 900px;
+    display: flex;
+    justify-content: space-between;
+    align-items: flex-end;
+    position: relative;
+    z-index: 2;
+}
+
+.access-left {
+    display: flex;
+    flex-direction: column;
+}
+
+#bubble-text {
+    position: absolute;
+    top: 45px;
+    left: 138px;
+}
+
+.form {
+    height: 478px;
+    width: 822px;
+    background-color: #fff;
+    margin-bottom: 128px;
+    padding: 60px;
+    display: flex;
+    justify-content: space-between;
+    position: relative;
+    z-index: 3;
+}
+
+.form-left {
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+}
+
+.form-left-arrows {
+    display: flex;
+    justify-content: space-between;
+    margin-top: 6px;
+}
+
+.form-left-arrows-left path:first-child, .form-left-arrows-right path:first-child {
+    fill: white;
+    transition: fill 0.3s ease;
+}
+
+.form-left-arrows-left:hover path:first-child, .form-left-arrows-right:hover path:first-child {
+    fill: #DFEBFF;
+}
+
+.form-right {
+    color: #A2B4CF;
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+}
+
+.form-right-list {
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+}
+
+.input-field {
+    border: none;
+    outline: none;
+    background: transparent;
+    color: #154287;
+    width: 50%;
+}
+
+.input-field::placeholder {
+    color: #A2B4CF;
+}
+
+input[type="date"] {
+    color: #A2B4CF;
+}
+
+.form-right-info {
+    display: flex;
+    flex-direction: column;
+}
+
+.line {
+    height: 6px;
+    width: 422px;
+    background-color: #154287;
+}
+
+.age-warning {
+    display: flex;
+    justify-content: space-between;
+}
+
+.warning circle {
+    fill: #A2B4CF;
+    transition: fill 0.3s ease;
+}
+
+.warning:hover circle {
+    fill: #809BC2;
+}
+
+.warning {
+    position: relative;
+    cursor: pointer;
+}
+
+.warning-img {
+    position: absolute;
+    scale: 1.5;
+    top: 70px;
+    left: 90%;
+    transform: translateX(-50%);
+    width: 200px;
+    z-index: 10;
+}
+
+.access-btn {
+    padding: 10px 0;
+    background-color: #154287;
+    color: #fff;
+    transition: background-color 0.3s ease;
+}
+
+.access-btn:hover {
+    background-color: #809BC2;
+}
+
+/* баблы */
+
+.talk {
+    margin-top: 50px;
+    margin-left: -70px;
+    display: flex;
+    justify-content: space-between;
+    overflow: hidden;
+}
+
+/* 3 блок "меню" */
+
+.menu-wrapper {
+    position: relative;
+}
+
+.menu {
+    display: flex;
+    gap: 28px;
+    overflow-x: auto;
+    margin-top: 100px;
+    padding: 0 50px;
+    scrollbar-width: none;
+    -ms-overflow-style: none;
+}
+
+.menu::-webkit-scrollbar {
+    display: none;
+}
+
+.bubble-menu {
+    position: absolute;
+    top: -35%;
+    left: 60%;
+    z-index: 1;
+}
+
+.menu-card {
+    height: 423px;
+    width: 400px;
+    background-color: #154287;
+    border: 10px solid #fff;
+    flex-shrink: 0;
+    transition: background-color 0.3s ease;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    position: relative;
+    z-index: 2;
+}
+
+.menu-card.show-content {
+    padding: 50px 20px 50px 40px;
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+}
+
+.menu-card:hover {
+    background-color: #21529E;
+}
+
+.menu-card-content {
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+    height: 100%;
+}
+
+.menu-card-content:first-child {
+    align-items: center;
+}
+
+.menu-card-content-list {
+    display: flex;
+    flex-direction: column;
+    gap: 15px;
+}
+
+/* 4 блок "бар" */
+
+.bar {
+    background-image: url("../images/4-bar/bar-counter.svg");
+    height: 900px;
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+}
+
+.bar .container {
+    position: relative;
+    display: flex;
+    justify-content: space-evenly;
+    align-items: flex-end;
+    height: 900px;
+    padding-bottom: 60px;
+}
+
+.bar-question {
+    position: absolute;
+    top: 100px;
+    left: 800px;
+}
+
+.cup {
+    position: relative;
+    z-index: 2;
+    cursor: pointer;
+    transition: transform 0.3s ease;
+}
+
+.cup.open {
+    transform: translateY(-80px);
+}
+
+.dice-layer {
+    position: absolute;
+    inset: 0;
+    z-index: 1;
+    pointer-events: none;
+}
+
+.dice {
+    position: absolute;
+    bottom: -20px;
+    left: 50%;
+    transform: translateX(-50%);
+    width: 70px;
+}
+
+/* 5 блок "концерт" */
+
+.concert {
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+    background-image: url("../images/5-concert/bg-concert.svg");
+    height: 900px;
+    background-size: cover;
+    background-position: center;
+    background-repeat: repeat-x;
+    position: relative;
+}
+
+.lets-play {
+    background-image: url("../images/5-concert/bg-lets-play.svg");
+    height: 350px;
+    background-size: contain;
+    background-position: left;
+    background-repeat: no-repeat;
+    color: #0F3267;
+}
+
+.lets-play .px70 {
+    padding: 40px 0 0 90px;
+}
+
+.instruments {
+    display: flex;  
+    justify-content: space-between;
+    position: absolute;
+    top: 220px;
+    left: 170px;
+}
+
+.instrument {
+    transform: scale(0.9);
+    transition: transform 0.3s ease;
+    cursor: pointer;
+    position: relative;
+}
+
+.note {
+    position: absolute;
+    pointer-events: none;
+    animation: note 2s ease-out forwards;
+}
+
+.instrument.active {
+    transform: scale(1.0);
+}
+
+#guitar {
+    rotate: -6deg;
+    margin-top: 20px;
+}
+
+#trumpet {
+    rotate: 18deg;
+    margin-top: 30px;
+}
+
+.scene {
+    width: 100%;
+    height: auto;
+    margin-bottom: -170px;
+}
+
+.scene img {
+    width: 100%;
+    height: 100%;
+    object-fit: contain; 
+    object-position: center; 
+    display: block;
+}
+
+/* 6 блок "возвращение домой" */
+
+.back-home {
+    height: 1100px;
+    background-color: #0A2651;
+}
+
+.game-wrapper {
+    padding-top: 350px;
+    padding-bottom: 100px;
+    display: flex;
+    background-color: #0A2651;
+    gap: 30px;
+}
+
+.game-info {
+    width: 520px;
+    height: 600px;
+    padding: 55px 52px;
+    border: 10px solid #fff;
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+}
+
+.instructions {
+    margin-top: 40px;
+    display: flex;
+    flex-direction: column;
+    gap: 15px;
+}
+
+.bottles {
+    display: flex;
+    align-self: flex-end;
+}
+
+#maze {
+    display: grid;
+    grid-template-columns: repeat(14, 50px);
+    grid-template-rows: repeat(10, 50px);
+    background: #0A2651;
+    border: 10px solid #fff;
+}
+
+.cell { 
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    width: 50px;
+    height: 50px;
+}
+
+.wall { 
+    background: #0A2651; 
+}
+
+.path {
+    background: #fff; border: 0.5px solid #eee; 
+}
+
+.grasshopper { 
+    background: #CFFF04;
+    border-radius: 50%;
+    transform: scale(0.8);
+}
+
+.bird {
+    background-image: url(../images/6-back-home/bird.svg);
+    background-size: 80%;
+    background-repeat: no-repeat;
+    background-position: center;
+    background-color: #fff; 
+}
+
+.mobile-controls {
+    display: flex;
+    justify-content: center;
+    gap: 10px;
+    margin-top: 10px;
+}
+
+.control-btn {
+    width: 172px;
+    height: 71px;
+    background: #fff;
+    color: #0A2651;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 60px;
+    cursor: pointer;
+    transition: background-color 0.3s ease;
+}
+
+.control-btn:hover {
+    background-color: #DFEBFF;
+}
+
+.popup {
+    position: fixed;
+    inset: 0;
+    background: rgba(0, 0, 0, 0.6);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    z-index: 1000;
+}
+
+.hidden {
+    display: none;
+}
+
+.popup-content {
+    display: flex;
+    flex-direction: column;
+    gap: 30px;
+    align-items: center;
+    max-width: 600px;
+    background: #154287;
+    padding: 60px 40px;
+    border: 10px solid #fff;
+    text-align: center;
+}
+
+#popup-btn {
+    padding: 17px 60px;
+    background-color: #fff;
+    color: #154287;
+    transition: background-color 0.3s ease;
+}
+
+#popup-btn:hover {
+    background-color: #DFEBFF;
+}
+
+/* футер  */
+
+.footer {
+    width: 100%;
+    background-color: #0A2651;
+    display: flex;
+    justify-content: center;
+}
+
+.footer-container {
+    display: flex;
+    justify-content: space-between;
+    align-items: end;
+    max-width: 1440px;
+    width: 100%;
+    box-sizing: border-box;
+    margin-bottom: 50px;
+}
+
+.footer-logo {
+    display: flex;
+    justify-content: flex-start;
+}
+
+.my-name {
+    display: flex;
+    flex-direction: column;
+    gap: 13px;
+    justify-self: center;
+}
+
+.teachers {
+    display: flex;
+    flex-direction: column;
+    gap: 9px;
+}
+
+.teachers-names {
+    display: flex;
+    flex-direction: column;
+}

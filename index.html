@@ -1,0 +1,272 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Kruzhki</title>
+    <link rel="stylesheet" href="stylesheets/styles.css">
+    <link rel="icon" type="image/svg+xml" href="images/favicon.svg">
+    <script src="js/scripts.js" defer></script>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/p5.js/1.9.0/p5.min.js"></script>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/p5.js/1.9.0/addons/p5.sound.min.js"></script>
+</head>
+</head>
+<body>
+    <div class="enter gradient">
+        <div class="lights">
+            <img class="light-left" src="images/1-enter/light.svg">
+            <img class="light-right" src="images/1-enter/light.svg">
+        </div>
+        <div class="container">
+            <div class="flex-up">
+                <button class="btn-question" data-text="Добро пожаловать в&nbsp;бар! Желаем вам хорошенько расслабиться. Ах&nbsp;да, не&nbsp;забудьте предъявись пропуск охраннику">
+                    <svg width="182" height="163" viewBox="0 0 182 163" fill="none">
+                    <path d="M56 5.5L86.5 29.5L121 0L135.5 40L182 29.5L158 64L176 84.5L152.5 92L176 110.5L135.5 125.5L138.5 150L108 136.5L67 163L62 125.5L5 119L52 87L0 60.5L56 49.5V5.5Z"/>
+                    <path d="M61.5 74.5L97 57.5L137.5 72.5L97 90L92.5 107" stroke="#154287" stroke-width="8"/>
+                    <rect x="87.1435" y="112" width="8" height="8" transform="rotate(15.5416 87.1435 112)" fill="#154287"/>
+                    </svg>
+                </button>
+            </div>
+            <div class="flex-down">
+                <div class="flex-down-btn">
+                    <div class="btn-data">
+                        <div class="px70">ЗАПРЫГНУТЬ</div>
+                        <div class="btn-arrow"><img src="images/1-enter/arrow.svg"></div>
+                    </div>
+                    <button class="btn-enter">
+                        <svg  width="392" height="167" viewBox="0 0 392 167" fill="none">
+                        <path d="M30.2833 0L37.5737 49.709L6.16881 56.9699L22.432 97.7425L0 118.408L34.2089 132.371L30.2833 148.569L102.066 137.957L145.808 148.569L197.402 134.605L245.631 167L329.751 134.605L372.372 148.569L361.156 110.03L392 82.1037L361.156 61.9967L349.379 27.9264L282.644 43.5652L277.597 27.9264L245.631 43.5652L219.273 27.9264L181.139 49.709L168.24 11.7291L99.8226 43.5652L30.2833 0Z"/>
+                        </svg>
+                    </button>
+                </div>
+                <div class="flex-down-logo">
+                    <div class="letters-left">П</div>
+                    <div class="letters-right">О</div>
+                    <div class="dash">БАР</div>
+                    <div class="letters-left">П</div>
+                    <div class="letters-right">Р</div>
+                    <div class="letters-left">Ы</div>
+                    <div class="letters-right">К</div>
+                    <div class="letters-left move-R">Р</div>
+                    <div class="letter-Y">
+                        <div class="green-logo-circles">
+                            <div class="green-circle-top"></div>
+                            <div class="green-circle-bottom"></div>
+                        </div>
+                        <div class="move-Y">Y</div>
+                    </div>
+                    <div class="letters-left move-ZH">Ж</div>
+                    <div class="letters-right move-K">К</div>
+                    <div class="letters-left">И</div>
+                </div>
+            </div>
+        </div>
+    </div>
+    <div class="access">
+        <div id="p5-bg"></div> 
+        <div class="entrance">
+            <div class="lock"><img src="images/2-access/lock.svg"></div>
+            <div class="entrance-line"></div>
+        </div>
+        <div class="container">
+            <div class="access-left">
+                <div id="bubble-text"><img src="images/2-access/bubble-text.svg"></div>
+                <div id="security"><img src="images/2-access/security.svg"></div>
+            </div>
+            <div class="access-right">
+                <div class="form">
+                    <div class="form-left">
+                        <div class="form-left-avatar"><img id="avatar-img" src="images/2-access/avatar-1.svg"></div>
+                        <div class="form-left-arrows">
+                            <button class="form-left-arrows-left">
+                                <svg width="116" height="84" viewBox="0 0 116 84" fill="none">
+                                <path d="M3 3H113V81H3V3Z" fill="white" stroke="#154287" stroke-width="6"/>
+                                <path d="M80 18.5L29 42L80 65V18.5Z" fill="#154287"/>
+                                </svg>
+                            </button>
+                            <button class="form-left-arrows-right">
+                                <svg width="116" height="84" viewBox="0 0 116 84" fill="none">
+                                <path d="M3 3H113V81H3V3Z" fill="white" stroke="#154287" stroke-width="6"/>
+                                <path d="M36 19L87 42.5L36 65.5V19Z" fill="#154287"/>
+                                </svg>
+                            </button>
+                        </div>
+                    </div>
+                    <div class="form-right">
+                        <div class="form-right-list">
+                            <div class="form-right-info">
+                                <input class="input-field font-fors px40" type="text" placeholder="имя">
+                                <div class="line"></div>
+                            </div>
+                            <div class="form-right-info">
+                                <input class="input-field font-fors px40" type="text" placeholder="фамилия">
+                                <div class="line"></div>
+                            </div>
+                            <div class="form-right-info">
+                                <div class="age-warning">
+                                    <input class="input-field font-fors px40" type="date">
+                                    <div class="warning">
+                                        <svg xmlns="http://www.w3.org/2000/svg" width="27" height="27" viewBox="0 0 27 27" fill="none">
+                                        <circle cx="13.5" cy="13.5" r="13.5"/>
+                                        <path d="M15.54 22H11.9V11.5H15.54V22ZM15.54 10.2H11.9V7.2H15.54V10.2Z" fill="white"/>
+                                        </svg>
+                                        <img class="warning-img hidden" src="images/2-access/warning-img.svg">
+                                    </div>
+                                </div>
+                                <div class="line"></div>
+                            </div>
+                        </div>
+                        <button class="access-btn px40 font-fors">подтвердить</button>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+    <div class="talk">
+        <img src="images/3-before-talk/bubble-1.svg">
+        <img src="images/3-before-talk/bubble-2.svg">
+        <img src="images/3-before-talk/bubble-3.svg">
+    </div>
+    <div class="menu-wrapper">
+        <img class="bubble-menu" src="images/3-menu/bubble-menu.svg">
+        <div class="menu">
+            
+            <div class="menu-card">
+                <img class="menu-img" src="images/3-menu/drink-1.svg">
+                <div class="menu-card-content hidden">
+                    <div class="menu-card-content px70">НЕКТАРИТА</div>
+                    <div class="menu-card-content-list px36 font-fors">
+                        <div class="menu-card-content-list-item">концентрат цветочного нектара</div>
+                        <div class="menu-card-content-list-item">сок дикого лайма</div>
+                        <div class="menu-card-content-list-item">сироп из минералов почвы</div>
+                    </div>
+                </div>
+            </div>
+            <div class="menu-card">
+                <img class="menu-img" src="images/3-menu/drink-2.svg">
+                <div class="menu-card-content hidden">
+                    <div class="menu-card-content px70">РОСА-ТОНИК</div>
+                    <div class="menu-card-content-list px36 font-fors">
+                        <div class="menu-card-content-list-item">собранная на&nbsp;рассвете роса</div>
+                        <div class="menu-card-content-list-item">настой луговых трав</div>
+                        <div class="menu-card-content-list-item">пар утреннего тумана</div>
+                    </div>
+                </div>
+            </div>
+            <div class="menu-card">
+                <img class="menu-img" src="images/3-menu/drink-3.svg">
+                <div class="menu-card-content hidden">
+                    <div class="menu-card-content px70">РОЗМАРТИНИ</div>
+                    <div class="menu-card-content-list px36 font-fors">
+                        <div class="menu-card-content-list-item">джин, настоянный на&nbsp;шипах розы</div>
+                        <div class="menu-card-content-list-item">сироп из&nbsp;лепестков магнолии</div>
+                        <div class="menu-card-content-list-item">розовая вода</div>
+                    </div>
+                </div>
+            </div>
+            <div class="menu-card">
+                <img class="menu-img small-img" src="images/3-menu/drink-4.svg">
+                <div class="menu-card-content hidden">
+                    <div class="menu-card-content px70">ЖУККОЛАДА</div>
+                    <div class="menu-card-content-list px36 font-fors">
+                        <div class="menu-card-content-list-item">тёмное какао</div>
+                        <div class="menu-card-content-list-item">горький ликёр из&nbsp;коры</div>
+                        <div class="menu-card-content-list-item">капля древесной смолы</div>
+                    </div>
+                </div>
+            </div>
+            <div class="menu-card">
+                <img class="menu-img" src="images/3-menu/drink-5.svg">
+                <div class="menu-card-content hidden">
+                    <div class="menu-card-content px70">КЛЕВЕРОНИ</div>
+                    <div class="menu-card-content-list px36 font-fors">
+                        <div class="menu-card-content-list-item">настой молодого клевера на&nbsp;росе</div>
+                        <div class="menu-card-content-list-item">сухой вермут из&nbsp;полевых трав</div>
+                        <div class="menu-card-content-list-item">пыльца белых цветов</div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+    <div class="bar">
+        <div class="container">
+            <button class="btn-question bar-question" data-text="Местные бармены любят азартные игры, вы&nbsp;не&nbsp;против сыграть? Попробуйте угадать под каким стаканом лежит кубик!">
+                <svg width="182" height="163" viewBox="0 0 182 163" fill="none">
+                <path d="M56 5.5L86.5 29.5L121 0L135.5 40L182 29.5L158 64L176 84.5L152.5 92L176 110.5L135.5 125.5L138.5 150L108 136.5L67 163L62 125.5L5 119L52 87L0 60.5L56 49.5V5.5Z"/>
+                <path d="M61.5 74.5L97 57.5L137.5 72.5L97 90L92.5 107" stroke="#154287" stroke-width="8"/>
+                <rect x="87.1435" y="112" width="8" height="8" transform="rotate(15.5416 87.1435 112)" fill="#154287"/>
+                </svg>
+            </button>
+            <div class="dice-layer"></div>
+            <div id="cup-1" class="cup"><img src="images/4-bar/cup.svg"></div>
+            <div id="cup-2" class="cup"><img src="images/4-bar/cup.svg"></div>
+            <div id="cup-3" class="cup"><img src="images/4-bar/cup.svg"></div>
+        </div>
+    </div>
+    <div class="concert">
+        <div class="lets-play">
+            <div class="px70 white">СЫГРАЙ С НАШИМИ МУЗЫКАНТАМИ<br>НА ГЛАВНОЙ СЦЕНЕ БАРА</div>
+        </div>
+        <div class="instruments">
+            <div id="drums" class="instrument"><img src="images/5-concert/drums.svg"></div>
+            <div id="guitar" class="instrument"><img src="images/5-concert/guitar.svg"></div>
+            <div id="trumpet" class="instrument"><img src="images/5-concert/trumpet.svg"></div>
+        </div>
+        <div class="scene"><img src="images/5-concert/scene.svg"></div>
+    </div>
+    <div class="back-home">
+        <div class="game-wrapper container">
+            <div class="game-info">
+                <div class="px70">ПОМОГИ КУЗНЕЧИКУ<br>НАЙТИ ПУТЬ ДОМОЙ!</div>
+                <div class="instructions">
+                    <div class="px40 font-fors">избегай птиц</div>
+                    <div class="px40 font-fors">управляй стрелками<br>на клавиатуре<br>или на экране</div>
+                </div>
+                <div class="bottles"><img src="images/6-back-home/bottles.svg"></div>
+            </div>
+
+            <div class="game-field-container">
+                <div id="maze"></div>
+                
+                <div class="mobile-controls">
+                    <div class="control-btn" id="btn-left">◀</div>
+                    <div class="control-btn" id="btn-up">▲</div>
+                    <div class="control-btn" id="btn-down">▼</div>
+                    <div class="control-btn" id="btn-right">▶</div>
+                </div>
+            </div>
+        </div>
+        <div id="popup" class="popup hidden">
+            <div class="popup-content">
+                <div id="popup-text" class="px70"></div>
+                <button id="popup-btn" class="px40"></button>
+            </div>
+        </div>
+        <div class="footer">
+            <div class="footer-container container">
+                <div class="footer-logo"><img src="images/logo-hse.svg"></div>
+                <div class="my-name">
+                    <div class="px70">Маргарита Зайко</div>
+                    <div class="px48">БН25Д302</div>
+                </div>
+                <div class="teachers">
+                    <div class="px32">КУРАТОРЫ:</div>
+                    <div class="teachers-names">
+                        <div class="px40">Станислав Евдокимов</div>
+                        <div class="px40">Юрий Сыров</div>
+                    </div>
+                </div>
+            </div>
+        </div>
+        <div id="rotate-warning" class="rotate-warning hidden">
+        <div class="rotate-content">
+            <div class="rotate-title"><img src="images/7-rotate/logo-brand.svg"></div>
+            <div class="rotate-arrow"><img src="images/7-rotate/arrow-rotate.svg"></div>
+            <div class="rotate-text">ПЕРЕВЕРНИ<br>ТЕЛЕФОН</div>
+            <div class="security-rotate"><img src="images/7-rotate/security-rotate.svg"></div>
+        </div>
+    </div>
+    </div>
+</body>
+</html>
+

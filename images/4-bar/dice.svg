@@ -1,0 +1,14 @@
+<svg width="138" height="149" viewBox="0 0 138 149" fill="none" xmlns="http://www.w3.org/2000/svg">
+<rect y="11" width="138" height="138" rx="25" fill="white"/>
+<circle cx="40" cy="51" r="9" fill="#154287"/>
+<circle cx="40" cy="109" r="9" fill="#154287"/>
+<circle cx="98" cy="51" r="9" fill="#154287"/>
+<circle cx="98" cy="109" r="9" fill="#154287"/>
+<mask id="mask0_313_338" style="mask-type:alpha" maskUnits="userSpaceOnUse" x="3" y="0" width="131" height="61">
+<path d="M134 30.5C134 47.3447 104.675 61 68.5 61C32.3253 61 3 47.3447 3 30.5C3 9.5 32.3253 0 68.5 0C104.675 0 134 8.5 134 30.5Z" fill="#D9D9D9"/>
+</mask>
+<g mask="url(#mask0_313_338)">
+<path d="M23.3786 3.09023C25.0554 1.9673 27.0506 1.50011 29.0687 1.50011L111 1.5C111 1.5 115 2 123.5 10.5C126.5 13.5 133 21.0001 133 21.0001H5C5 21.0001 8 17 14.5 10.5C18.131 6.86902 21.2938 4.48627 23.3786 3.09023Z" fill="#F4F4F4"/>
+</g>
+<ellipse cx="69" cy="10.5" rx="7" ry="2.5" fill="#154287"/>
+</svg>
